@@ -57,3 +57,15 @@ Run tests: `cd server && npm test`
 - Redis adapter so Socket.IO scales across several API instances
 - Ordering of cards within a column, task assignees and due dates
 - Integration tests with mongodb-memory-server
+
+## Screenshots
+
+### Boards and sign up
+
+| Your boards | Sign up |
+| --- | --- |
+| ![Boards list](screenshots/boards.png) | ![Sign up page](screenshots/signup.png) | ![Board](screenshots/board.png) |****
+
+### Runs anywhere with Docker
+
+![Docker containers running](screenshots/docker.png)
