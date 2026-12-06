@@ -64,7 +64,8 @@ Run tests: `cd server && npm test`
 
 | Your boards | Sign up |
 | --- | --- |
-| ![Boards list](screenshots/boards.png) | ![Sign up page](screenshots/signup.png) | ![Board](screenshots/board.png) |****
+| ![Boards list](screenshots/boards.png) | ![Sign up page](screenshots/signup.png) |
+![Board](screenshots/board.png) |
 
 ### Runs anywhere with Docker
 
