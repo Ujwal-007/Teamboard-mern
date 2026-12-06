@@ -51,12 +51,6 @@ Run tests: `cd server && npm test`
 | POST | /api/boards/:id/members | invite by email (owner, admin) |
 | POST / PATCH / DELETE | /api/boards/:id/tasks[/:taskId] | emits `task:*` socket events |
 
-## Deploying to AWS (how I'd ship it)
-
-- Frontend: S3 + CloudFront
-- API: ECS Fargate (or EC2) behind an ALB with sticky sessions or a Redis adapter for Socket.IO
-- Database: MongoDB Atlas, secrets in AWS Secrets Manager
-- Infra as code with CloudFormation, deployed through CodePipeline
 
 ## Next improvements
 
